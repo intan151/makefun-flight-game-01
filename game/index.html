@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SKY COURIER — Kurir Udara Kepulauan Terbang</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #061020;
+    height: 100%;
+    overflow: hidden;
+  }
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  #wrap {
+    position: relative;
+    width: 1280px;
+    height: 720px;
+  }
+  canvas {
+    display: block;
+    width: 1280px;
+    height: 720px;
+    background: #3f8fd2;
+    cursor: pointer;
+  }
+  #hint {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -26px;
+    text-align: center;
+    color: #9db8d2;
+    font-size: 13px;
+  }
+</style>
+</head>
+<body>
+  <div id="wrap">
+    <canvas id="game" width="1280" height="720"></canvas>
+    <div id="hint">SKY COURIER — ↑↓ throttle &nbsp;•&nbsp; ←→ kendali hidung &nbsp;•&nbsp; F flap &nbsp;•&nbsp; P jeda &nbsp;•&nbsp; R ulang &nbsp;•&nbsp; M bisu</div>
+  </div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
